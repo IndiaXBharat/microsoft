@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Ruchita ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{
+      font-family:'Poppins',sans-serif;
+      background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+      color:#fff;
+      min-height:100vh;
+      overflow-x:hidden;
+    }
+
+    /* floating hearts */
+    .heart{
+      position:fixed;
+      bottom:-20px;
+      width:18px;height:18px;
+      background:#ff4d6d;
+      transform:rotate(45deg);
+      animation:float 8s linear infinite;
+      opacity:.8;
+    }
+    .heart::before,.heart::after{
+      content:'';
+      position:absolute;
+      width:18px;height:18px;
+      background:#ff4d6d;
+      border-radius:50%;
+    }
+    .heart::before{top:-9px;left:0}
+    .heart::after{left:-9px;top:0}
+
+    @keyframes float{
+      0%{transform:translateY(0) rotate(45deg)}
+      100%{transform:translateY(-110vh) rotate(45deg);opacity:0}
+    }
+
+    header{
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:20px;
+      animation:fade 1.5s ease;
+    }
+
+    header h1{
+      font-size:2.8rem;
+      margin-bottom:15px;
+    }
+
+    header p{
+      font-size:1.1rem;
+      max-width:600px;
+      opacity:.9;
+    }
+
+    section{
+      max-width:900px;
+      margin:40px auto;
+      padding:30px 20px;
+      animation:slide 1.2s ease;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.08);
+      border-radius:18px;
+      padding:25px;
+      margin-bottom:25px;
+      backdrop-filter:blur(10px);
+      box-shadow:0 10px 30px rgba(0,0,0,.3);
+    }
+
+    h2{
+      margin-bottom:15px;
+      color:#ffb3c6;
+      text-align:center;
+    }
+
+    p{line-height:1.8;font-size:1rem}
+
+    .timeline .item{
+      margin-bottom:15px;
+    }
+
+    .proposal{
+      text-align:center;
+      margin-top:40px;
+    }
+
+    .proposal h1{
+      font-size:2.2rem;
+      margin-bottom:15px;
+      animation:pulse 2s infinite;
+    }
+
+    @keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.05)}100%{transform:scale(1)}}
+
+    button{
+      padding:14px 30px;
+      border:none;
+      border-radius:30px;
+      font-size:1.05rem;
+      margin:10px;
+      cursor:pointer;
+    }
+
+    .yes{background:#ff4d6d;color:#fff}
+    .no{background:#eee;color:#333}
+
+    footer{
+      text-align:center;
+      padding:25px;
+      opacity:.8;
+      font-size:.9rem;
+    }
+
+    @keyframes fade{from{opacity:0}to{opacity:1}}
+    @keyframes slide{from{transform:translateY(40px);opacity:0}to{transform:translateY(0);opacity:1}}
+  </style>
+</head>
+<body>
+
+<!-- Music Start Popup -->
+<div id="musicPopup" style="position:fixed;inset:0;background:rgba(0,0,0,0.7);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;z-index:9999;">
+  <div style="background:rgba(255,255,255,0.1);border-radius:20px;padding:30px 25px;text-align:center;max-width:320px;box-shadow:0 20px 40px rgba(0,0,0,.5);">
+    <h2 style="margin-bottom:10px;color:#ffb3c6;">Hey Ruchita ❤️</h2>
+    <p style="font-size:.95rem;line-height:1.6;opacity:.9;margin-bottom:20px;">
+      Is website ko feel karne ke liye thoda music zaroori hai.
+      Tap on me to start with background music 🎵
+    </p>
+    <button onclick="startMusic()" style="padding:12px 26px;border:none;border-radius:25px;font-size:1rem;background:#ff4d6d;color:#fff;cursor:pointer;">Tap to Start</button>
+  </div>
+</div>
+
+<audio id="music" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<header>
+  <h1>Ruchita ❤️</h1>
+  <p>
+    Shayad ye website perfect na ho, jaise main bhi perfect nahi hoon.
+    Par jo likha hai wo bilkul saccha hai. Mujhse galti ho gayi,
+    maine aapse kuch zyada bol diya aur aapko bura laga.
+    Isliye ye sab likh raha hoon — bina drama, bina jhooth.
+    Sirf dil ki baat.
+  </p>
+  <div style="margin-top:30px;opacity:.8;font-size:.9rem;">↓ Scroll down</div>
+</header>
+
+<section>
+  <div class="card">
+    <h2>Sorry 😔</h2>
+    <p>
+      Ruchita, main ye maanta hoon ki meri wajah se aapko hurt hua.
+      Shayad main apni baat sahi tareeke se nahi rakh paaya,
+      par mera intention kabhi bhi aapko dukh dena nahi tha.
+    </p>
+    <p>
+      Main koi perfect insaan nahi hoon, par jab baat aapki hoti hai,
+      to main genuinely care karta hoon. Agar waqt peeche le ja sakta,
+      to main apne words zaroor badal deta.
+    </p>
+  </div>
+
+  <div class="card timeline">
+    <h2>Hamari Kahani ✨</h2>
+    <div class="item">
+      💌 Sab kuch ek random Instagram message se shuru hua tha.
+      Aapne poocha tha kaun ho tum, aur maine bina soche seedha bol diya —
+      <b>kya aap meri girlfriend banogi?</b>
+    </div>
+    <div class="item">
+      📸 Jab maine aapse photo maangi aur aapne gusse mein mujhe block kar diya,
+      us din thoda bura laga tha, par sach kahun to wahi din samajh aa gaya tha
+      ki aap simple nahi ho, aap different ho.
+    </div>
+    <div class="item">
+      ❤️ Aaj hum physically mile nahi hain,
+      par phir bhi aap mere din ka sabse important hissa ho.
+      Distance sirf jagah ka hota hai, feelings ka nahi.
+    </div>
+  </div>
+    <div class="item">📸 Photo maangi aur gusse mein block 😅 — tab samjha aap kitni special ho.</div>
+    <div class="item">❤️ Aaj mile nahi hain, par dil se jude hue hain.</div>
+  </div>
+
+  <div class="card">
+    <h2>Aap Mere Liye 💖</h2>
+    <p>
+      Aap meri life ka wo hissa ban chuki ho jiska replacement nahi ho sakta.
+      Aapke bina cheezein chal sakti hain, par achi nahi lagti.
+    </p>
+    <p>
+      Main aapse ye wada to nahi kar sakta ki main kabhi galti nahi karunga,
+      par ye zaroor keh sakta hoon ki main hamesha aapko choose karunga.
+      Please mujhe kabhi chhod ke mat jaana.
+    </p>
+  </div>
+</section>
+
+<footer>
+  Made with real feelings, not AI 🤍
+</footer>
+
+<script>
+  function startMusic(){
+    const music=document.getElementById('music');
+    music.play();
+    document.getElementById('musicPopup').style.display='none';
+  }
+
+  for(let i=0;i<30;i++){
+    const h=document.createElement('div');
+    h.className='heart';
+    h.style.left=Math.random()*100+'vw';
+    h.style.animationDuration=5+Math.random()*5+'s';
+    document.body.appendChild(h);
+  }
+</script>
+
+</body>
+</html>
